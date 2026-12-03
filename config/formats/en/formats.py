@@ -1,4 +1,4 @@
-"""Formats anglais d'EasyMaint : dates JJ/MM/AAAA (usage européen et britannique), nombres 1,234.5."""
+"""Formats anglais d'VivaMaint : dates JJ/MM/AAAA (usage européen et britannique), nombres 1,234.5."""
 DATE_FORMAT = "d/m/Y"
 DATETIME_FORMAT = "d/m/Y H:i"
 SHORT_DATE_FORMAT = "d/m/Y"

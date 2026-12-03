@@ -644,7 +644,7 @@ def build_template():
 
     readme = workbook.create_sheet(gettext("Lisez-moi"))
     for line in [
-        gettext("Import de mesures EasyMaint"),
+        gettext("Import de mesures VivaMaint"),
         "",
         gettext("1. Remplissez la feuille « Mesures » : une ligne par mesure."),
         gettext("2. Date : JJ/MM/AAAA HH:MM (cellule date Excel ou texte). Les dates futures sont refusées."),

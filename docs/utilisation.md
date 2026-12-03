@@ -1,4 +1,4 @@
-# Prise en main d'EasyMaint
+# Prise en main d'VivaMaint
 
 ## Premier paramétrage (administrateur)
 
@@ -103,7 +103,7 @@ Les pièces non stockées (achat direct, dépannage chez un fournisseur) se sais
 
 **Demandes d'achat** (droit « Créer des demandes d'achat ») : Magasin › Demandes d'achat › « Nouvelle demande d'achat » : fournisseur suggéré, motif, OT ou équipement, date souhaitée, puis les articles (référence du magasin, ou description libre d'une pièce non stockée). « Imprimer », faire signer (demandeur, responsable maintenance) et transmettre au service achats, qui commande dans son propre logiciel. Pour le stock courant : « Réapprovisionner les articles sous le minimum » prépare une demande par fournisseur principal avec les quantités utiles.
 
-**Entrée sur bon de commande** (magasinier) : à réception de la copie papier du bon de commande, Magasin › Mouvements › « Entrée sur bon de commande » : fournisseur, n° de BC, n° de bon de livraison, magasin, puis chaque ligne (article, quantité reçue, prix unitaire HT du BC). Le stock, le coût moyen et le prix fournisseur sont mis à jour ; la fiche article garde l'historique des prix. Le document de réception du fournisseur (signé par le magasinier et un technicien) et la facture suivent leur circuit habituel hors d'EasyMaint.
+**Entrée sur bon de commande** (magasinier) : à réception de la copie papier du bon de commande, Magasin › Mouvements › « Entrée sur bon de commande » : fournisseur, n° de BC, n° de bon de livraison, magasin, puis chaque ligne (article, quantité reçue, prix unitaire HT du BC). Le stock, le coût moyen et le prix fournisseur sont mis à jour ; la fiche article garde l'historique des prix. Le document de réception du fournisseur (signé par le magasinier et un technicien) et la facture suivent leur circuit habituel hors d'VivaMaint.
 
 **Suivi** : l'accueil et la liste des articles signalent les articles **sous le minimum** (disponible = physique − réservé, comparé au mini), les pièces critiques, la valeur du stock ; export Excel des articles et des mouvements.
 
@@ -151,7 +151,7 @@ ou en anglais.
 
 ## À propos
 
-Le lien « EasyMaint · version … » en bas du menu ouvre la page « À propos » : version installée, licence libre
+Le lien « VivaMaint · version … » en bas du menu ouvre la page « À propos » : version installée, licence libre
 (AGPL-3.0), adresse du code source et composants utilisés. À communiquer au support avec toute demande.
 
 ## Journal d'activité

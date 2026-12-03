@@ -1,5 +1,5 @@
 """
-Tâches planifiées d'EasyMaint (service Docker « scheduler »).
+Tâches planifiées d'VivaMaint (service Docker « scheduler »).
 
     python manage.py run_scheduler
 
@@ -67,7 +67,7 @@ class Command(BaseCommand):
 
     def handle(self, *args, **options):
         hour = int(os.environ.get("EASYMAINT_SCHEDULER_HOUR", "2"))
-        self.stdout.write(f"Planificateur EasyMaint démarré : génération du préventif chaque jour à {hour} h.")
+        self.stdout.write(f"Planificateur VivaMaint démarré : génération du préventif chaque jour à {hour} h.")
         last_run = None
         while True:
             close_old_connections()

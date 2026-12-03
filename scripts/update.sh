@@ -1,5 +1,5 @@
 #!/bin/sh
-# Mise à jour d'EasyMaint (Linux), en une commande, depuis le dossier d'EasyMaint :
+# Mise à jour d'VivaMaint (Linux), en une commande, depuis le dossier d'VivaMaint :
 #   sh scripts/update.sh
 # Récupère la nouvelle version (git pull si le dossier est un dépôt Git ; sinon copiez-la avant),
 # sauvegarde, reconstruit et redémarre. Les migrations s'appliquent au redémarrage.

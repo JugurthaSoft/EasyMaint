@@ -1,1 +1,1 @@
-# Le patrimoine se gère dans l'interface EasyMaint (droits par entreprise), pas dans l'administration technique.
+# Le patrimoine se gère dans l'interface VivaMaint (droits par entreprise), pas dans l'administration technique.

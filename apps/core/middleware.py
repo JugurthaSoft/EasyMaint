@@ -57,7 +57,7 @@ class SecurityHeadersMiddleware:
     En-têtes de sécurité complémentaires à ceux de Django (SecurityMiddleware) :
     politique de sécurité du contenu (CSP) et restrictions des fonctions du navigateur.
 
-    La CSP n'autorise que les scripts servis par EasyMaint lui-même (aucun script en ligne,
+    La CSP n'autorise que les scripts servis par VivaMaint lui-même (aucun script en ligne,
     aucun site extérieur) : une injection de code dans une page ne peut pas s'exécuter.
     """
 

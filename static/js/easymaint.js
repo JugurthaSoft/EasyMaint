@@ -1,4 +1,4 @@
-/* EasyMaint — comportements communs (aucune dépendance en dehors de Bootstrap et HTMX). */
+/* VivaMaint — comportements communs (aucune dépendance en dehors de Bootstrap et HTMX). */
 
 /* Textes des graphiques : traduits selon la langue de la page (<html lang>). */
 (function () {

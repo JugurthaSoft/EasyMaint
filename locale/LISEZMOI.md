@@ -1,4 +1,4 @@
-# Traductions d'EasyMaint
+# Traductions d'VivaMaint
 
 Une installation fonctionne dans une seule langue (`EASYMAINT_LANGUAGE`). Le français est la langue de référence : tous les textes de l'interface sont écrits en français et
 marqués pour la traduction (`{% translate %}`, `{% blocktranslate %}`, `gettext`, `gettext_lazy`).

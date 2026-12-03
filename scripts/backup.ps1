@@ -1,5 +1,5 @@
-﻿# Sauvegarde EasyMaint sous Windows (PowerShell) : base PostgreSQL + fichiers joints.
-# Usage, depuis C:\easymaint :   powershell -ExecutionPolicy Bypass -File scripts\backup.ps1 [-Destination D:\Sauvegardes]
+﻿# Sauvegarde VivaMaint sous Windows (PowerShell) : base PostgreSQL + fichiers joints.
+# Usage, depuis C:\vivamaint :   powershell -ExecutionPolicy Bypass -File scripts\backup.ps1 [-Destination D:\Sauvegardes]
 # À planifier chaque nuit avec le Planificateur de tâches Windows.
 param([string]$Destination = ".\sauvegardes")
 

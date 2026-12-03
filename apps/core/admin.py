@@ -1,6 +1,6 @@
 """
 Administration technique de la plateforme (réservée au super-administrateur).
-Les utilisateurs de l'entreprise passent par l'interface EasyMaint, pas par cet écran.
+Les utilisateurs de l'entreprise passent par l'interface VivaMaint, pas par cet écran.
 """
 from django.contrib import admin
 

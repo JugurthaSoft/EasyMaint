@@ -1,4 +1,4 @@
-﻿# Mise à jour d'EasyMaint sous Windows, en une commande, depuis le dossier d'EasyMaint :
+﻿# Mise à jour d'VivaMaint sous Windows, en une commande, depuis le dossier d'VivaMaint :
 #   1. copiez la nouvelle version par-dessus le dossier (votre .env et vos sauvegardes sont conservés),
 #      ou laissez le script faire « git pull » si le dossier est un dépôt Git ;
 #   2. powershell -ExecutionPolicy Bypass -File scripts\update.ps1

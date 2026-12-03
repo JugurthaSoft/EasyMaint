@@ -1,4 +1,4 @@
-"""Fixtures communes des tests EasyMaint."""
+"""Fixtures communes des tests VivaMaint."""
 import pytest
 
 from apps.accounts.models import Role, User

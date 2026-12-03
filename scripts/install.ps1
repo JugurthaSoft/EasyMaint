@@ -1,5 +1,5 @@
-﻿# Installation d'EasyMaint sur un poste ou un serveur Windows (Docker Desktop).
-# Depuis le dossier d'EasyMaint (par exemple C:\easymaint), dans PowerShell :
+﻿# Installation d'VivaMaint sur un poste ou un serveur Windows (Docker Desktop).
+# Depuis le dossier d'VivaMaint (par exemple C:\vivamaint), dans PowerShell :
 #   powershell -ExecutionPolicy Bypass -File scripts\install.ps1            installation
 #   powershell -ExecutionPolicy Bypass -File scripts\install.ps1 -Demo      + données de démonstration
 # Le script peut être relancé sans risque : un fichier .env existant est conservé, une entreprise
@@ -43,7 +43,7 @@ if (Test-Path .env) {
   $text = $text -replace "(?m)^DJANGO_ALLOWED_HOSTS=.*$", "DJANGO_ALLOWED_HOSTS=localhost,127.0.0.1,$ip"
   $text = $text -replace "(?m)^DJANGO_CSRF_TRUSTED_ORIGINS=.*$", "DJANGO_CSRF_TRUSTED_ORIGINS=http://${ip}:8000"
   $text = $text -replace "(?m)^EASYMAINT_REQUIREMENTS=.*$", "EASYMAINT_REQUIREMENTS=base"
-  Write-Host "Langue d'EasyMaint pour toute l'entreprise (choix définitif) / EasyMaint language for the whole company:"
+  Write-Host "Langue d'VivaMaint pour toute l'entreprise (choix définitif) / VivaMaint language for the whole company:"
   Write-Host "  1 = Français    2 = English"
   $choice = Read-Host "Choix / Choice [1]"
   $language = if ($choice.Trim() -eq "2") { "en" } else { "fr" }
@@ -105,7 +105,7 @@ if ($Demo) {
 
 $hostIp = (EnvValue "DJANGO_ALLOWED_HOSTS" "localhost").Split(",") | ForEach-Object { $_.Trim() } |
   Where-Object { $_ -and $_ -notin @("localhost", "127.0.0.1", "web") } | Select-Object -Last 1
-Write-Host "`nEasyMaint est installé." -ForegroundColor Green
+Write-Host "`nVivaMaint est installé." -ForegroundColor Green
 Write-Host "Sur ce poste : http://localhost:$port"
 if ($hostIp) {
   Write-Host "Depuis les autres postes de l'usine : http://${hostIp}:$port"

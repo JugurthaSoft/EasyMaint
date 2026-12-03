@@ -1,4 +1,4 @@
-﻿# Restauration EasyMaint sous Windows. ATTENTION : remplace toutes les données actuelles.
+﻿# Restauration VivaMaint sous Windows. ATTENTION : remplace toutes les données actuelles.
 # Usage : powershell -ExecutionPolicy Bypass -File scripts\restore.ps1 -Dump sauvegardes\easymaint-db-AAAAMMJJ-HHMM.dump [-Media sauvegardes\easymaint-media-AAAAMMJJ-HHMM.tar.gz]
 # -Media accepte l'archive .tar.gz de la sauvegarde automatique ou le dossier produit par backup.ps1.
 param([Parameter(Mandatory = $true)][string]$Dump, [string]$Media = "")

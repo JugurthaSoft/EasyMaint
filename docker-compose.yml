@@ -1,4 +1,4 @@
-# EasyMaint — installation locale (Linux recommandé, ou Windows avec Docker Desktop)
+# VivaMaint — installation locale (Linux recommandé, ou Windows avec Docker Desktop)
 #   docker compose up -d --build
 # L'application est alors disponible sur http://<adresse-du-serveur>:8000
 services:

@@ -1,10 +1,10 @@
-# Traduction anglaise d'EasyMaint.
+# Traduction anglaise d'VivaMaint.
 # Copyright (C) 2026 Jamil KHALFALLAH et contributeurs
-# Ce fichier est distribué sous la même licence qu'EasyMaint (AGPL-3.0).
+# Ce fichier est distribué sous la même licence qu'VivaMaint (AGPL-3.0).
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: EasyMaint 1.1\n"
+"Project-Id-Version: VivaMaint 1.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-08 20:00+0100\n"
 "PO-Revision-Date: 2026-11-08 20:00+0100\n"
@@ -1435,8 +1435,8 @@ msgid "Lisez-moi"
 msgstr "Read me"
 
 #: apps/condition/importer.py:647
-msgid "Import de mesures EasyMaint"
-msgstr "EasyMaint measurement import"
+msgid "Import de mesures VivaMaint"
+msgstr "VivaMaint measurement import"
 
 #: apps/condition/importer.py:649
 msgid "1. Remplissez la feuille « Mesures » : une ligne par mesure."
@@ -3000,8 +3000,8 @@ msgstr "Data"
 
 #: apps/imports/importers.py:207
 #, python-format
-msgid "Import EasyMaint · %(title)s"
-msgstr "EasyMaint import · %(title)s"
+msgid "Import VivaMaint · %(title)s"
+msgstr "VivaMaint import · %(title)s"
 
 #: apps/imports/importers.py:211
 msgid "Colonne"
@@ -6206,8 +6206,8 @@ msgid "Se connecter"
 msgstr "Log in"
 
 #: templates/accounts/login.html:18
-msgid "Mot de passe oublié ? Contactez l'administrateur EasyMaint de votre entreprise."
-msgstr "Forgotten password? Contact your company's EasyMaint administrator."
+msgid "Mot de passe oublié ? Contactez l'administrateur VivaMaint de votre entreprise."
+msgstr "Forgotten password? Contact your company's VivaMaint administrator."
 
 #: templates/accounts/login.html:19
 msgid "logiciel libre (AGPL-3.0)"
@@ -7405,8 +7405,8 @@ msgid "Code source :"
 msgstr "Source code:"
 
 #: templates/core/_about_body.html:8
-msgid "fourni avec l'installation (dossier d'EasyMaint sur le serveur) ; il peut aussi être demandé à l'exploitant de ce service."
-msgstr "supplied with the installation (EasyMaint folder on the server); it can also be requested from the operator of this service."
+msgid "fourni avec l'installation (dossier d'VivaMaint sur le serveur) ; il peut aussi être demandé à l'exploitant de ce service."
+msgstr "supplied with the installation (VivaMaint folder on the server); it can also be requested from the operator of this service."
 
 #: templates/core/_about_body.html:9
 msgid "Installation, mise en service, formation et développements sur mesure : services proposés par l'auteur."
@@ -7419,8 +7419,8 @@ msgid "Aucun résultat pour « %(query)s »."
 msgstr "No results for “%(query)s”."
 
 #: templates/core/about.html:13
-msgid "À propos d'EasyMaint"
-msgstr "About EasyMaint"
+msgid "À propos d'VivaMaint"
+msgstr "About VivaMaint"
 
 #: templates/core/about.html:2
 msgid "À propos"
@@ -7765,8 +7765,8 @@ msgid "Vous avez masqué tous les blocs."
 msgstr "You have hidden all the blocks."
 
 #: templates/dashboard/home.html:20
-msgid "Bienvenue dans EasyMaint. Votre rôle ne donne pas encore accès à des modules ; contactez l'administrateur."
-msgstr "Welcome to EasyMaint. Your role does not yet give access to any modules; contact the administrator."
+msgid "Bienvenue dans VivaMaint. Votre rôle ne donne pas encore accès à des modules ; contactez l'administrateur."
+msgstr "Welcome to VivaMaint. Your role does not yet give access to any modules; contact the administrator."
 
 #: templates/dashboard/home.html:6
 #, python-format
@@ -7780,8 +7780,8 @@ msgid "Accès refusé"
 msgstr "Access denied"
 
 #: templates/errors/403.html:6
-msgid "Votre rôle ne donne pas accès à cette page. Si vous en avez besoin, adressez-vous à l'administrateur d'EasyMaint de votre entreprise."
-msgstr "Your role does not give access to this page. If you need it, contact your company's EasyMaint administrator."
+msgid "Votre rôle ne donne pas accès à cette page. Si vous en avez besoin, adressez-vous à l'administrateur d'VivaMaint de votre entreprise."
+msgstr "Your role does not give access to this page. If you need it, contact your company's VivaMaint administrator."
 
 #: templates/errors/403.html:7
 #: templates/errors/404.html:7
@@ -8842,8 +8842,8 @@ msgid "Définitions des indicateurs"
 msgstr "KPI definitions"
 
 #: templates/kpi/definitions.html:5
-msgid "Formules et périodes de calcul utilisées par EasyMaint. La période est celle choisie sur la page des indicateurs ; les graphiques couvrent les 12 derniers mois civils."
-msgstr "Formulas and calculation periods used by EasyMaint. The period is the one chosen on the KPI page; the charts cover the last 12 calendar months."
+msgid "Formules et périodes de calcul utilisées par VivaMaint. La période est celle choisie sur la page des indicateurs ; les graphiques couvrent les 12 derniers mois civils."
+msgstr "Formulas and calculation periods used by VivaMaint. The period is the one chosen on the KPI page; the charts cover the last 12 calendar months."
 
 #: templates/kpi/indicators.html:18
 msgid "Type (coûts)"

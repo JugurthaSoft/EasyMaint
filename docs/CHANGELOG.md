@@ -1,5 +1,11 @@
 # Historique des versions
 
+## 1.1.1 — Nouveau nom : VivaMaint (11/11/2026)
+
+- Le logiciel s'appelle désormais **VivaMaint** (anciennement EasyMaint), pour éviter toute confusion avec un logiciel commercial portant déjà ce nom. Écrans, documents PDF, exports, documentation et traductions sont mis à jour ; le logo passe de « EM » à « VM ».
+- Le dépôt devient https://github.com/JugurthaSoft/VivaMaint (l'ancienne adresse redirige automatiquement).
+- **Aucun changement pour une installation existante** : les noms techniques restent les mêmes (réglages `EASYMAINT_*` du `.env`, base de données, volumes Docker, fichiers de sauvegarde `easymaint-*`). Les données, les sauvegardes et le dossier d'installation sont conservés tels quels.
+
 ## 1.1.0 — Version anglaise (08/11/2026)
 
 ### Langue choisie à l'installation
@@ -21,7 +27,7 @@
 ## 1.0.0 — Version 1.0 : installation, déploiement en ligne, licence libre (08/11/2026)
 
 ### Installation et mise à jour
-- Installation en une commande : `scripts/install.ps1` (Windows) et `scripts/install.sh` (Linux) vérifient Docker, créent le `.env` avec une clé secrète et un mot de passe de base générés (jamais affichés), démarrent EasyMaint et créent l'entreprise et son administrateur (option démonstration).
+- Installation en une commande : `scripts/install.ps1` (Windows) et `scripts/install.sh` (Linux) vérifient Docker, créent le `.env` avec une clé secrète et un mot de passe de base générés (jamais affichés), démarrent VivaMaint et créent l'entreprise et son administrateur (option démonstration).
 - Mise à jour en une commande : `scripts/update.ps1` et `scripts/update.sh` (récupération par Git si disponible, sauvegarde préalable, reconstruction, redémarrage).
 
 ### Déploiement en ligne (SaaS)
@@ -29,7 +35,7 @@
 - Guide pas à pas `docs/deploiement-cloud.md` (serveur loué, DNS, sécurité, ajout et suspension d'un client, sauvegardes hors serveur, surveillance).
 
 ### Licence libre
-- EasyMaint est publié sous licence GNU AGPL-3.0 (fichiers `LICENSE`, `COPYRIGHT`, `CONTRIBUTING.md`).
+- VivaMaint est publié sous licence GNU AGPL-3.0 (fichiers `LICENSE`, `COPYRIGHT`, `CONTRIBUTING.md`).
 - Page « À propos » (lien en bas du menu et sur la page de connexion) : version, licence, adresse du code source (`EASYMAINT_SOURCE_URL`), composants libres utilisés.
 
 ### Documentation
@@ -49,7 +55,7 @@
 
 ### Sécurité
 - Blocage de la connexion après 5 échecs en 15 minutes pour un même identifiant (20 pour une même adresse IP), pendant 15 minutes ; le mot de passe n'est pas testé pendant le blocage. Réglable dans le `.env`. S'applique aussi à l'administration de la plateforme.
-- Politique de sécurité du contenu (CSP) : seuls les scripts d'EasyMaint s'exécutent (plus aucun script dans les pages) ; en-têtes Permissions-Policy, Referrer-Policy, X-Frame-Options, nosniff, Cross-Origin-Opener-Policy.
+- Politique de sécurité du contenu (CSP) : seuls les scripts d'VivaMaint s'exécutent (plus aucun script dans les pages) ; en-têtes Permissions-Policy, Referrer-Policy, X-Frame-Options, nosniff, Cross-Origin-Opener-Policy.
 - L'adresse IP n'est plus lue dans l'en-tête X-Forwarded-For (falsifiable) sauf derrière un proxy de confiance (`EASYMAINT_BEHIND_PROXY=true`).
 - Test automatique qui parcourt toutes les adresses de l'application : aucune page n'est accessible sans connexion, ni sans le droit requis.
 
@@ -114,7 +120,7 @@
 
 ## 0.5.0 — Phase 5, partie B : demandes d'achat et prix (08/11/2026)
 
-Les achats (commande, réception fournisseur, facture, paiement) restent gérés par le service achats dans son propre logiciel. EasyMaint prépare la demande et enregistre l'entrée en stock.
+Les achats (commande, réception fournisseur, facture, paiement) restent gérés par le service achats dans son propre logiciel. VivaMaint prépare la demande et enregistre l'entrée en stock.
 
 ### Demandes d'achat
 - Demande d'achat `DA-AAAA-…` : fournisseur suggéré, motif, OT et équipement concernés, date souhaitée, urgence, observations ; lignes avec un article du magasin (désignation, unité et dernier prix repris automatiquement) ou une pièce non stockée décrite librement.

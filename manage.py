@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Point d'entrée des commandes Django d'EasyMaint."""
+"""Point d'entrée des commandes Django d'VivaMaint."""
 import os
 import sys
 

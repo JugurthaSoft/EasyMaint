@@ -321,7 +321,7 @@ class Alert(TenantScopedModel):
 
 
 class ImportProfile(TenantScopedModel):
-    """Correspondance mémorisée entre les colonnes d'un fichier d'appareil et les champs d'EasyMaint."""
+    """Correspondance mémorisée entre les colonnes d'un fichier d'appareil et les champs d'VivaMaint."""
 
     name = models.CharField(_("nom"), max_length=150)
     mapping = models.JSONField(_("correspondance des colonnes"), default=dict, blank=True)

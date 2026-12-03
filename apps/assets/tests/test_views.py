@@ -203,11 +203,11 @@ def test_load_demo_command_is_idempotent():
     from apps.preventive.models import PreventivePlan
     from apps.workorders.models import WorkOrder
 
-    call_command("load_demo", password="Demo-EasyMaint-2026!")
+    call_command("load_demo", password="Demo-VivaMaint-2026!")
     tenant = Tenant.objects.get(code="demo")
     with tenant_context(tenant):
         first_count = WorkOrder.objects.count()
-    call_command("load_demo", password="Demo-EasyMaint-2026!")
+    call_command("load_demo", password="Demo-VivaMaint-2026!")
     with tenant_context(tenant):
         assert Equipment.objects.count() == 21
         assert Equipment.objects.filter(status="broken").count() == 2

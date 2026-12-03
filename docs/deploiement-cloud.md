@@ -1,6 +1,6 @@
 # Déploiement en ligne (SaaS)
 
-Ce guide met EasyMaint en ligne pour plusieurs entreprises clientes, chacune à sa propre adresse
+Ce guide met VivaMaint en ligne pour plusieurs entreprises clientes, chacune à sa propre adresse
 (`acme.mondomaine.tn`), en HTTPS. Les données restent séparées par entreprise (voir architecture.md).
 
 ## 1. Ce qu'il faut
@@ -33,7 +33,7 @@ adduser easymaint && usermod -aG docker easymaint
 
 Conseillé : connexion SSH par clé uniquement, mises à jour de sécurité automatiques (`unattended-upgrades`).
 
-## 4. Installer EasyMaint
+## 4. Installer VivaMaint
 
 ```bash
 su - easymaint
@@ -109,6 +109,6 @@ Le script détecte le mode SaaS, fait `git pull`, sauvegarde, reconstruit et red
 
 ## Rappel licence (AGPL-3.0)
 
-Proposer EasyMaint en ligne est autorisé, y compris contre paiement. Si vous avez **modifié** le code, vous
+Proposer VivaMaint en ligne est autorisé, y compris contre paiement. Si vous avez **modifié** le code, vous
 devez proposer à vos utilisateurs le code source de votre version : renseigner `EASYMAINT_SOURCE_URL`
 (dépôt public), affiché dans la page « À propos ».

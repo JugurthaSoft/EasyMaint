@@ -1,4 +1,4 @@
-"""Formats français d'EasyMaint : dates JJ/MM/AAAA, séparateur décimal virgule."""
+"""Formats français d'VivaMaint : dates JJ/MM/AAAA, séparateur décimal virgule."""
 DATE_FORMAT = "d/m/Y"
 DATETIME_FORMAT = "d/m/Y H:i"
 SHORT_DATE_FORMAT = "d/m/Y"

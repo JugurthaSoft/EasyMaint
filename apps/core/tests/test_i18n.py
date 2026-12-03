@@ -141,7 +141,7 @@ def test_imports_recognise_english_headers(client, tenant_a, admin_a, equipment_
 
 @pytest.mark.django_db
 def test_english_demo(db):
-    call_command("load_demo", password="Demo-EasyMaint-2026!", lang="en", code="demo-en")
+    call_command("load_demo", password="Demo-VivaMaint-2026!", lang="en", code="demo-en")
     from apps.assets.models import Equipment, Location
     from apps.core.models import Tenant
 

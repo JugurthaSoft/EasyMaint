@@ -1,4 +1,4 @@
-# Installation et exploitation d'EasyMaint (serveur de l'entreprise)
+# Installation et exploitation d'VivaMaint (serveur de l'entreprise)
 
 Pour un hébergement en ligne multi-entreprise (SaaS), voir [deploiement-cloud.md](deploiement-cloud.md).
 
@@ -13,7 +13,7 @@ sh scripts/install.sh          # ou : sh scripts/install.sh --demo  (ajoute les 
 ```
 
 Le script vérifie Docker, crée le fichier `.env` (clé secrète et mot de passe de la base générés
-automatiquement, jamais affichés), construit et démarre EasyMaint, puis demande le nom de l'entreprise,
+automatiquement, jamais affichés), construit et démarre VivaMaint, puis demande le nom de l'entreprise,
 son code et l'identifiant de l'administrateur (mot de passe saisi de façon masquée). Il peut être relancé
 sans risque : un `.env` existant est conservé, une entreprise existante n'est pas recréée.
 
@@ -48,16 +48,16 @@ Il est prévu pour être définitif : le changer plus tard traduit l'interface, 
 ### Installation sous Windows
 
 1. Installer [Docker Desktop](https://www.docker.com/products/docker-desktop/) (moteur WSL 2) et le régler pour **démarrer avec Windows** (Paramètres › General › Start Docker Desktop when you sign in). Pour un poste qui sert de serveur, désactiver la mise en veille.
-2. Décompresser EasyMaint dans `C:\easymaint`.
+2. Décompresser VivaMaint dans `C:\vivamaint`.
 3. Dans PowerShell :
 
 ```powershell
-cd C:\easymaint
+cd C:\vivamaint
 powershell -ExecutionPolicy Bypass -File scripts\install.ps1          # ou ... install.ps1 -Demo
 ```
 
 4. Autoriser le port 8000 dans le pare-feu Windows si les autres postes n'accèdent pas à l'application :
-   `New-NetFirewallRule -DisplayName "EasyMaint" -Direction Inbound -Protocol TCP -LocalPort 8000 -Action Allow` (PowerShell administrateur).
+   `New-NetFirewallRule -DisplayName "VivaMaint" -Direction Inbound -Protocol TCP -LocalPort 8000 -Action Allow` (PowerShell administrateur).
 
 ### Serveur sans aucun accès Internet
 
@@ -77,7 +77,7 @@ docker compose up -d
 ### Sauvegarde automatique (service `backup`)
 
 Chaque nuit à partir de 1 h, le service `backup` sauvegarde la base PostgreSQL et les fichiers joints
-dans le dossier **`sauvegardes`** à côté de `docker-compose.yml` (`C:\easymaint\sauvegardes` sous Windows),
+dans le dossier **`sauvegardes`** à côté de `docker-compose.yml` (`C:\vivamaint\sauvegardes` sous Windows),
 puis efface les sauvegardes de plus de 14 jours. Heure et durée se règlent dans le `.env`
 (`EASYMAINT_BACKUP_HOUR`, `EASYMAINT_BACKUP_KEEP_DAYS`). L'état est visible dans
 **Paramètres › Sauvegardes** (alerte si la dernière sauvegarde a plus de 2 jours).
@@ -92,7 +92,7 @@ même machine ne protège ni d'une panne de disque ni d'un vol.
 
 ### Sauvegarde manuelle vers un autre dossier
 
-Sous **Windows** (PowerShell, depuis `C:\easymaint`) :
+Sous **Windows** (PowerShell, depuis `C:\vivamaint`) :
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts\backup.ps1 -Destination D:\Sauvegardes

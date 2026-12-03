@@ -2,7 +2,7 @@
 Démonstration en anglais (installation en anglais, ou load_demo --lang en).
 
 Les données de démonstration sont écrites en français dans les modules « demo ». En anglais :
-- le chargement se fait avec la langue anglaise active : tout texte produit par EasyMaint lui-même
+- le chargement se fait avec la langue anglaise active : tout texte produit par VivaMaint lui-même
   (motifs de mouvements, comptes rendus générés…) sort directement en anglais ;
 - puis les textes de démonstration sont remplacés par leur traduction (DEMO_EN), champ par champ ;
 - avec un autre code que « demo » (--code demo-en), les identifiants reçoivent un suffixe (« s.bensalah.en »).

@@ -17,7 +17,7 @@
 {% elif has_any_block %}
 <div class="card-em empty-state">{% translate "Vous avez masqué tous les blocs." %} <a href="{% url 'dashboard:customize' %}">{% translate "Personnaliser l'accueil" %}</a></div>
 {% else %}
-<div class="card-em">{% translate "Bienvenue dans EasyMaint. Votre rôle ne donne pas encore accès à des modules ; contactez l'administrateur." %}</div>
+<div class="card-em">{% translate "Bienvenue dans VivaMaint. Votre rôle ne donne pas encore accès à des modules ; contactez l'administrateur." %}</div>
 {% endif %}
 {% endblock %}
 {% block extra_js %}

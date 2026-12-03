@@ -1,4 +1,4 @@
-# Image unique d'EasyMaint, identique pour l'installation locale et le SaaS.
+# Image unique d'VivaMaint, identique pour l'installation locale et le SaaS.
 FROM python:3.12-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \

@@ -54,7 +54,7 @@ def backups(request):
     })
 
 
-# Composants libres utilisés par EasyMaint et leurs licences (affichés dans « À propos »).
+# Composants libres utilisés par VivaMaint et leurs licences (affichés dans « À propos »).
 COMPONENTS = [
     ("Django", "BSD-3-Clause"), ("Django REST framework", "BSD-3-Clause"), ("PostgreSQL / psycopg", "PostgreSQL / LGPL-3.0"),
     ("Bootstrap", "MIT"), ("HTMX", "0BSD"), ("Chart.js", "MIT"), ("ReportLab", "BSD-3-Clause"), ("openpyxl", "MIT"),

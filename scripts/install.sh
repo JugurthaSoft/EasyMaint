@@ -1,5 +1,5 @@
 #!/bin/sh
-# Installation d'EasyMaint sur un serveur Linux (Docker et le plugin « docker compose » installés).
+# Installation d'VivaMaint sur un serveur Linux (Docker et le plugin « docker compose » installés).
 #   sh scripts/install.sh            installation
 #   sh scripts/install.sh --demo     + données de démonstration
 # Relançable sans risque : un .env existant est conservé, une entreprise existante n'est pas recréée.
@@ -25,7 +25,7 @@ else
   printf "Adresse IP de ce serveur sur le réseau de l'usine [%s] : " "$ip"
   read -r answer
   [ -n "$answer" ] && ip="$answer"
-  echo "Langue d'EasyMaint pour toute l'entreprise (choix définitif) / EasyMaint language for the whole company:"
+  echo "Langue d'VivaMaint pour toute l'entreprise (choix définitif) / VivaMaint language for the whole company:"
   echo "  1 = Français    2 = English"
   printf "Choix / Choice [1] : "
   read -r choice
@@ -82,9 +82,9 @@ fi
 
 host_ip=$(env_value DJANGO_ALLOWED_HOSTS localhost | tr ',' '\n' | grep -vE '^(localhost|127\.0\.0\.1|web|)$' | tail -n1)
 if [ -n "$host_ip" ]; then
-  printf '\nEasyMaint est installé : http://%s:%s\n' "$host_ip" "$port"
+  printf '\nVivaMaint est installé : http://%s:%s\n' "$host_ip" "$port"
 else
-  printf '\nEasyMaint est installé : http://localhost:%s\n' "$port"
+  printf '\nVivaMaint est installé : http://localhost:%s\n' "$port"
   echo "Accès depuis les autres postes : ajoutez l'adresse IP du serveur dans DJANGO_ALLOWED_HOSTS et DJANGO_CSRF_TRUSTED_ORIGINS du .env."
 fi
 echo "Sauvegarde automatique chaque nuit dans le dossier « sauvegardes » : copiez-le régulièrement hors du serveur."

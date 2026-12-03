@@ -1,4 +1,4 @@
-# Contributing to EasyMaint
+# Contributing to VivaMaint
 
 **English** | [Français](CONTRIBUTING.fr.md)
 

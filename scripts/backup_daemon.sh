@@ -1,7 +1,7 @@
 #!/bin/sh
 # Service « backup » de docker-compose : sauvegarde automatique chaque nuit, avec rotation.
 #   - base PostgreSQL (pg_dump, format compressé) + fichiers joints (photos, documents, rapports) ;
-#   - dans le dossier « sauvegardes » à côté de docker-compose.yml (C:\easymaint\sauvegardes sous Windows) ;
+#   - dans le dossier « sauvegardes » à côté de docker-compose.yml (C:\vivamaint\sauvegardes sous Windows) ;
 #   - une fois par jour à partir de EASYMAINT_BACKUP_HOUR, puis suppression des sauvegardes de plus de
 #     EASYMAINT_BACKUP_KEEP_DAYS jours.
 # Sauvegarde immédiate :  docker compose exec backup sh /scripts/backup_daemon.sh --maintenant

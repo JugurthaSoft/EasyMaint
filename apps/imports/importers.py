@@ -204,7 +204,7 @@ class Importer:
             sheet.column_dimensions[chr(ord("A") + index) if index < 26 else "A" + chr(ord("A") + index - 26)].width = max(14, len(str(f.label)) + 4)
         sheet.freeze_panes = "A2"
         readme = workbook.create_sheet(gettext("Lisez-moi"))
-        readme.append([gettext("Import EasyMaint · %(title)s") % {"title": self.title}])
+        readme.append([gettext("Import VivaMaint · %(title)s") % {"title": self.title}])
         readme.append([str(self.description)])
         readme.append([str(self.unique_hint)])
         readme.append([])

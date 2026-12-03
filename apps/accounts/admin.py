@@ -5,7 +5,7 @@ from django.contrib.auth.forms import UserChangeForm, UserCreationForm
 from .forms import AdminLoginForm
 from .models import Role, User
 
-# Même blocage après plusieurs échecs que la page de connexion d'EasyMaint.
+# Même blocage après plusieurs échecs que la page de connexion d'VivaMaint.
 admin.site.login_form = AdminLoginForm
 
 
@@ -26,7 +26,7 @@ class UserAdmin(BaseUserAdmin):
     add_form = PlatformUserCreationForm
     list_display = ("username", "first_name", "last_name", "tenant", "role", "is_active")
     list_filter = ("tenant", "is_active", "is_superuser")
-    fieldsets = BaseUserAdmin.fieldsets + (("EasyMaint", {"fields": ("tenant", "role", "phone", "job_title")}),)
+    fieldsets = BaseUserAdmin.fieldsets + (("VivaMaint", {"fields": ("tenant", "role", "phone", "job_title")}),)
 
 
 @admin.register(Role)

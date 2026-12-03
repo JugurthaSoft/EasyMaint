@@ -1,5 +1,5 @@
 """
-Paramètres communs d'EasyMaint.
+Paramètres communs d'VivaMaint.
 
 Toute valeur qui dépend de l'installation (base de données, clé secrète, mode
 de déploiement) est lue dans les variables d'environnement : le même code sert
@@ -27,10 +27,10 @@ def env_list(name, default=""):
 
 
 # Version affichée dans l'application (« À propos », menu) ; suivre docs/CHANGELOG.md.
-EASYMAINT_VERSION = "1.1.0"
+EASYMAINT_VERSION = "1.1.1"
 # Adresse publique du code source (dépôt Git). La licence AGPL-3.0 impose de proposer le code source
 # aux utilisateurs d'une version modifiée accessible par le réseau : la page « À propos » l'affiche.
-EASYMAINT_SOURCE_URL = env("EASYMAINT_SOURCE_URL", "https://github.com/jugurthasoft/easymaint")
+EASYMAINT_SOURCE_URL = env("EASYMAINT_SOURCE_URL", "https://github.com/JugurthaSoft/VivaMaint")
 
 SECRET_KEY = env("DJANGO_SECRET_KEY", "dev-insecure-change-me")
 DEBUG = env_bool("DJANGO_DEBUG", False)
@@ -55,7 +55,7 @@ INSTALLED_APPS = [
     "django.contrib.humanize",
     "rest_framework",
     "rest_framework.authtoken",
-    # Applications EasyMaint (ordre = dépendances)
+    # Applications VivaMaint (ordre = dépendances)
     "apps.core",
     "apps.accounts",
     "apps.assets",

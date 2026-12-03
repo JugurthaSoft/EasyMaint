@@ -1,12 +1,12 @@
-# EasyMaint — GMAO libre pour PME industrielles
+# VivaMaint — GMAO libre pour PME industrielles
 
 [English](README.md) | **Français**
 
 « La puissance fonctionnelle d'une GMAO professionnelle, avec la simplicité d'utilisation d'une application moderne. »
 
-**Version 1.1.0** · logiciel libre sous licence **AGPL-3.0** · © 2026 Jamil KHALFALLAH et contributeurs · un logiciel [JugurthaSoft](https://jugurthasoft.com)
+**Version 1.1.1** · logiciel libre sous licence **AGPL-3.0** · © 2026 Jamil KHALFALLAH et contributeurs · un logiciel [JugurthaSoft](https://jugurthasoft.com)
 
-Code source : https://github.com/jugurthasoft/easymaint · Contact : contact@jugurthasoft.com
+Code source : https://github.com/JugurthaSoft/VivaMaint · Contact : contact@jugurthasoft.com
 
 Application web en français ou en anglais, langue choisie à l'installation (Django, HTMX, Bootstrap 5, PostgreSQL), livrée en conteneurs Docker. Le même code
 sert pour une installation sur un serveur de l'usine, sans Internet, et pour un hébergement en ligne
@@ -26,7 +26,7 @@ multi-entreprise (SaaS).
 
 ## Installation rapide
 
-Sous Windows (Docker Desktop installé), depuis le dossier d'EasyMaint :
+Sous Windows (Docker Desktop installé), depuis le dossier d'VivaMaint :
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts\install.ps1 -Demo
@@ -57,7 +57,7 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements/dev.txt
 sh scripts/vendor_static.sh          # Bootstrap, HTMX, Chart.js en local
 python manage.py migrate             # SQLite par défaut en développement
-python manage.py load_demo --password "Demo-EasyMaint-2026"
+python manage.py load_demo --password "Demo-VivaMaint-2026"
 python manage.py runserver
 ```
 
@@ -76,7 +76,7 @@ Les contributions sont bienvenues (corrections, traductions, nouvelles fonctions
 
 ## Licence et services
 
-EasyMaint est un logiciel libre : vous pouvez l'utiliser, l'étudier, le modifier et le redistribuer selon les
+VivaMaint est un logiciel libre : vous pouvez l'utiliser, l'étudier, le modifier et le redistribuer selon les
 termes de la [GNU Affero General Public License version 3](LICENSE) (voir aussi [COPYRIGHT](COPYRIGHT)).
 Si vous proposez une version modifiée à des utilisateurs par un réseau (service en ligne), vous devez leur
 donner accès à son code source (`EASYMAINT_SOURCE_URL`, affiché dans la page « À propos »).
